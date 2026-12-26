@@ -1,0 +1,18 @@
+{
+  "name": "vite-react-compiler-raw-dts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "build:without-compiler": "COMPILER=off vite build"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "6.4.0",
+    "oxc-transform-react": "0.164.0",
+    "vite": "^8.4.0"
+  }
+}
